@@ -35,7 +35,7 @@
 const AbhijeetGawali = {
   role        : "Full Stack Developer",
   focus       : ["MERN Stack", "Chrome Extensions", "REST APIs", "Auth Systems"],
-  currentlyOn : "backend","API"
+  currentlyOn : "Full stack project",
   techPhilosophy : "Clean architecture + beautiful UI = products people love",
   openTo      : ["Collaborations", "Freelance", "Full-time Roles"],
   contact     : "gawalishambu@gmail.com",
