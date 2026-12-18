@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=28&duration=3000&pause=1200&color=00C4FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;React+Developer;UI%2FUX+Designer;"/>
 
 </div>
-- 🌱 I’m currently learning **backend**
+- 🌱 I’m currently learning **AI**
 
 - 💬 Ask me about **react,tailwind,javascript**
 
