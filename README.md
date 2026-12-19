@@ -8,7 +8,7 @@
 </div>
 - 🌱 I’m currently learning **AI**
 
-- 💬 Ask me about **react,tailwind,javascript**
+- 💬 Ask me about **backend,frontend**
 
 - 📫 How to reach me **gawalishambu@gmail.com**
 
